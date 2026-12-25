@@ -22,7 +22,7 @@ export function SiteFooter() {
           <p className="bt-label">Get it</p>
           <ul className="mt-3 space-y-2 text-sm">
             <li><a className="text-muted hover:text-text" href="https://booleanworks.com">booleanworks.com</a></li>
-            <li><a className="text-muted hover:text-text" href="https://github.com/itsanubhav009/baton-ai-whatsapp-assistant">Source on GitHub</a></li>
+            <li><a className="text-muted hover:text-text" href="https://github.com/boolean-works/baton-ai-whatsapp-assistant">Source on GitHub</a></li>
           </ul>
         </div>
       </div>
